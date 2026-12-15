@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-194631-4B74-DotProductCriterionForWeaklyOctahedralLineSets",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "eaa328863eaa87cfff26870720f60f2d40bd50edb5d2c50bc20cd671b076813a",
+      "source": {
+        "revision": "2d96f076a0ab7da2f9be274e25f937a86119b4d0",
+        "path": "README.md",
+        "sha256": "a05a6afbf39aec49778b23af66ddce7d7c818b3c08e78e1e57bb71d3c320f7ad",
+        "authors": [
+          "Jonathan A. Noel"
+        ],
+        "locator": "Open Problem Garden, node 56328, Discussion, equivalent definition and Lemma",
+        "prior_credit": "Jonathan A. Noel gives this criterion as a lemma in Open Problem Garden and calls it an equivalent definition in both postings."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $S$ be any set of lines through the origin in $\\mathbb R^3$. The set $S$ is weakly octahedral if and only if for every three lines in $S$ and all nonzero vectors $x,y,z$ spanning them, $$\\langle x,y\\rangle\\langle x,z\\rangle\\langle y,z\\rangle\\ge 0.$$",
+          "title": "A dot product criterion for weakly octahedral line sets",
+          "value": "The criterion replaces the search for a separate orthonormal basis for each triple by a sign test on its three dot products."
+        },
+        "zh": {
+          "statement": "设 $S$ 是 $\\mathbb R^3$ 中过原点的任意直线集。$S$ 具有弱八面体性质，当且仅当对 $S$ 中任意三条直线和分别张成它们的任意非零向量 $x,y,z$，都有 $$\\langle x,y\\rangle\\langle x,z\\rangle\\langle y,z\\rangle\\ge 0.$$",
+          "title": "弱八面体直线集的内积判据",
+          "value": "每组三条直线只需检查三个内积的乘积符号，就可以判断是否存在所需的正交归一基。"
+        }
+      }
+    }
+  }
 }
