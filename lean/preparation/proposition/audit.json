@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "空集同时满足两项全称条件，对空集不作额外要求。",
+      "clause": "lines",
+      "conclusion": "在同一直线集合上比较三元子集条件与内积检验。",
+      "definitions": "非零向量按比例等价正好得到过原点的无向直线。",
+      "dependencies": "射影化用一维子空间代表过原点的直线，排除零向量。",
+      "hypotheses": "集合无张成全空间的要求，也没有可测性或闭性限制。",
+      "nonvacuity": "三个坐标轴就是该射影空间中三个不同的点。",
+      "quantifiers": "全称变量取遍实三维射影空间的所有子集，允许无穷集。",
+      "scope_and_credit": "原文在开头指定实三维空间，未改为有限射影平面。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "若某个内积为零，则其余非零配对不成环，能逐个定向。",
+      "clause": "equivalence",
+      "conclusion": "反向把单位向量定向为两两内积非负，选内积最大的一对向第三者正交补投影，余内积仍非负，补成同卦限。",
+      "definitions": "每个三元子集各选择一次正交基，坐标允许弱同号。",
+      "dependencies": "单位内积至多为一，最大一对的内积不小于其余二者的乘积。",
+      "hypotheses": "同一卦限内的代表可以全部定向到非负坐标，彼此内积非负。",
+      "nonvacuity": "三根正交轴同时满足弱条件与内积非负的判据。",
+      "quantifiers": "任给集合都要求两个命题可以相互推出，不能只证明单向。",
+      "scope_and_credit": "两处原文都明说等价定义，支持取充分且必要条件。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "重复两线时乘积为自内积与同一个内积平方之积。",
+      "clause": "triple",
+      "conclusion": "互异时形成三元子集，任一三元子集也可以依次列出。",
+      "definitions": "几何侧用自然基数恰为三的子集，三条线互异。",
+      "dependencies": "无限集合的自然基数为零，不能被误判为三元子集。",
+      "hypotheses": "内积检验一侧没有要求任取的三个元素两两不同。",
+      "nonvacuity": "两元素集合没有三元子集，每个有序三元组都有重复项。",
+      "quantifiers": "从同一集合任意取三条有序直线，可以出现重复项。",
+      "scope_and_credit": "对重复项的扩展不强化原文关于三个不同元素的条件。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "负倍数只会翻转两个相关因子的符号，积的符号不变。",
+      "clause": "representatives",
+      "conclusion": "总乘积乘上三比例之积的平方，符号及零值不变。",
+      "definitions": "同一直线的另一个非零张成向量等于代表乘非零实数。",
+      "dependencies": "实内积的双线性和实数非零平方为正保证等价。",
+      "hypotheses": "任意改变三个比例会使每个比例各进入两个内积因子。",
+      "nonvacuity": "给定三个坐标轴可各自选择任一正向或负向单位向量。",
+      "quantifiers": "每个射影点使用一个固定非零代表来计算三个因子。",
+      "scope_and_credit": "原文任意张成向量的量词由代表选择无关性完整覆盖。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "两线正交使整个乘积为零，正八面体的闭面允许这种情形。",
+      "clause": "sign",
+      "conclusion": "零在乘积左侧，因此保留了原文的大于等于零方向。",
+      "definitions": "三个因子分别对应三条直线所有无序二元组合。",
+      "dependencies": "内积的对称性保证交换代表向量的顺序不改变积。",
+      "hypotheses": "内积取实值，在通常的实数序中可判断非负性。",
+      "nonvacuity": "向量一二零、一负二零与首坐标轴给出负乘积，判据可失败。",
+      "quantifiers": "对每个有序三元组检查同一不等式，不需逐对非负。",
+      "scope_and_credit": "只检验三个内积的乘积，不要求预先存在统一的定向。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "eb2aa34b7df4d8331a1e268a05f73979cea743eeb377cd19245b49e2b8fe4a55",
+  "repository": "lean4human/L4H-20261215-194631-4B74-DotProductCriterionForWeaklyOctahedralLineSets",
+  "reviewer_operation": "site-review-edaocZpywAMqVi6Dn8pt_MvWvlTfnqmEmTn_gZlJzWU",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "三维实射影点集上的三元子集条件与所有有序三元组的内积乘积符号双向比较。任取非零倍代表只会乘正平方，重复直线和零内积均已保留，坐标同号允许正八面体边界。",
+  "source_digest": "a05a6afbf39aec49778b23af66ddce7d7c818b3c08e78e1e57bb71d3c320f7ad",
+  "target_id": "proposition"
+}
